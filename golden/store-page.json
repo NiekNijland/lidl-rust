@@ -1,0 +1,36 @@
+{
+  "url": "https://www.lidl.nl/s/nl-NL/winkel/amsterdam/hemonylaan-25a/",
+  "name": "Lidl - Amsterdam, Hemonylaan 25A",
+  "street": "Hemonylaan 25A",
+  "city": "Amsterdam",
+  "region": "Provincie Noord-Holland",
+  "postalCode": "1074 BJ",
+  "latitude": 52.35791,
+  "longitude": 4.90147,
+  "services": [
+    "Zelfscankassa’s",
+    "Lidl Plus",
+    "Warme Bakker"
+  ],
+  "openingHours": [
+    {
+      "days": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ],
+      "opens": "08:00",
+      "closes": "22:00"
+    },
+    {
+      "days": [
+        "Sunday"
+      ],
+      "opens": "09:00",
+      "closes": "21:00"
+    }
+  ]
+}

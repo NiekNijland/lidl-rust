@@ -1,0 +1,57 @@
+{
+  "url": "https://www.lidl.nl/h/vershoudbakjes-en-voorraadpotten/h10070711",
+  "title": "Vershoudbakjes en voorraadpotten",
+  "items": [
+    {
+      "id": 100401558,
+      "title": "SILVERCREST® Glazen vershoudbakjes",
+      "url": "https://www.lidl.nl/p/silvercrest-glazen-vershoudbakjes/p100401558",
+      "category": "Assortiment/Keuken & Huishouden/Servies & bestek/Bewaarbakjes & vershouddozen",
+      "categoryPath": "Werelden van nood/Keuken & Huishouden/Opslag en organisatie",
+      "inStoreOnly": false,
+      "priceCents": 899,
+      "previousPriceCents": 1199,
+      "discountPercent": 25,
+      "packaging": null,
+      "unitPriceText": null,
+      "priceValidFrom": "2026-11-25T23:00Z",
+      "priceValidUntil": "2026-12-13T22:59:59Z",
+      "lidlPlus": null,
+      "imageUrl": "https://www.lidl.nl/assets/gcp131b405fda314fccbd450ae5f6802d88.jpg"
+    },
+    {
+      "id": 100409686,
+      "title": "PARKSIDE® Thermo-lunchbox, Fan Edition",
+      "url": "https://www.lidl.nl/p/parkside-thermo-lunchbox-fan-edition/p100409686",
+      "category": "Assortiment/Keuken & Huishouden/Servies & bestek/Bewaarbakjes & vershouddozen",
+      "categoryPath": "Werelden van nood/Bouwmarkt & tuin/Werkplaats & Hardware",
+      "inStoreOnly": false,
+      "priceCents": 899,
+      "previousPriceCents": null,
+      "discountPercent": null,
+      "packaging": null,
+      "unitPriceText": null,
+      "priceValidFrom": "2026-12-03T18:31:54.805Z",
+      "priceValidUntil": null,
+      "lidlPlus": null,
+      "imageUrl": "https://www.lidl.nl/assets/gcpb22e590fd78b48a8afc75cc9393b68b8.jpg"
+    },
+    {
+      "id": 100406575,
+      "title": "SILVERCREST® Vershoudbakjes met deksel - 17-delig",
+      "url": "https://www.lidl.nl/p/silvercrest-vershoudbakjes-met-deksel-17-delig/p100406575",
+      "category": "Assortiment/Keuken & Huishouden/Servies & bestek/Bewaarbakjes & vershouddozen",
+      "categoryPath": "Werelden van nood/Keuken & Huishouden/Opslag en organisatie",
+      "inStoreOnly": false,
+      "priceCents": 999,
+      "previousPriceCents": null,
+      "discountPercent": null,
+      "packaging": null,
+      "unitPriceText": null,
+      "priceValidFrom": "2026-11-12T16:05:18.288Z",
+      "priceValidUntil": null,
+      "lidlPlus": null,
+      "imageUrl": "https://www.lidl.nl/assets/gcp547f9c6850a745f09464a4f2f318343a.jpg"
+    }
+  ]
+}

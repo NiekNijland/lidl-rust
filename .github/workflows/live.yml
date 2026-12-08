@@ -1,0 +1,25 @@
+name: Live Tests
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}
+  cancel-in-progress: true
+
+jobs:
+  live:
+    name: Live Lidl (public data only)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+      - name: Execute live tests
+        env:
+          LIDL_LIVE_TESTS: "1"
+        run: cargo test --all-features --locked --test live -- --ignored --test-threads=1

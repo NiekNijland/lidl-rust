@@ -1,0 +1,13 @@
+{
+  "response":{
+    "numFound":1,
+    "start":0,
+    "maxScore":9.20608,
+    "numFoundExact":true,
+    "docs":[{
+      "type":"postcode",
+      "weergavenaam":"Dam, 1012JS Amsterdam",
+      "centroide_ll":"POINT(4.89410619 52.37291108)"
+    }]
+  }
+}

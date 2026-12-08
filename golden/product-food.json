@@ -1,0 +1,18 @@
+{
+  "id": 11150915,
+  "title": "Avocado ready to eat",
+  "brand": null,
+  "gtin": null,
+  "priceCents": 199,
+  "currency": "EUR",
+  "availability": "InStoreOnly",
+  "inStoreOnly": true,
+  "imageUrls": [
+    "https://www.lidl.nl/assets/gcp6773278c596e42b489c626b94a9f51db.png",
+    "https://www.lidl.nl/assets/gcp403e69df7dcb42568b5ee25470ef0392.png"
+  ],
+  "ratingValue": null,
+  "ratingCount": null,
+  "description": null,
+  "url": "https://www.lidl.nl/p/avocado-ready-to-eat/p11150915"
+}

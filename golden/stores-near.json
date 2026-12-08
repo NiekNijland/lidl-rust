@@ -1,0 +1,418 @@
+[
+  {
+    "id": "NL00135",
+    "name": "Amsterdam",
+    "type": "STORE",
+    "street": "Hemonylaan",
+    "houseNumber": "25A",
+    "postalCode": "1074 BJ",
+    "city": "Amsterdam",
+    "state": "Noord-Holland",
+    "latitude": 52.35791,
+    "longitude": 4.90147,
+    "distanceKm": 1.1,
+    "status": "open",
+    "timeZone": "Europe/Amsterdam",
+    "openingDays": [
+      {
+        "date": "2026-12-08",
+        "reason": "REGULAR",
+        "ranges": [
+          {
+            "from": "2026-12-08T08:00:00",
+            "to": "2026-12-08T22:00:00"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-09",
+        "reason": "REGULAR",
+        "ranges": [
+          {
+            "from": "2026-12-09T08:00:00",
+            "to": "2026-12-09T22:00:00"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-10",
+        "reason": "REGULAR",
+        "ranges": [
+          {
+            "from": "2026-12-10T08:00:00",
+            "to": "2026-12-10T22:00:00"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-11",
+        "reason": "REGULAR",
+        "ranges": [
+          {
+            "from": "2026-12-11T08:00:00",
+            "to": "2026-12-11T22:00:00"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-12",
+        "reason": "REGULAR",
+        "ranges": [
+          {
+            "from": "2026-12-12T08:00:00",
+            "to": "2026-12-12T22:00:00"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-13",
+        "reason": "SUNDAY_REPEAT",
+        "ranges": [
+          {
+            "from": "2026-12-13T09:00:00",
+            "to": "2026-12-13T21:00:00"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-14",
+        "reason": "REGULAR",
+        "ranges": [
+          {
+            "from": "2026-12-14T08:00:00",
+            "to": "2026-12-14T22:00:00"
+          }
+        ]
+      }
+    ],
+    "regularHours": {
+      "monday": [
+        {
+          "from": "08:00",
+          "to": "22:00"
+        }
+      ],
+      "tuesday": [
+        {
+          "from": "08:00",
+          "to": "22:00"
+        }
+      ],
+      "wednesday": [
+        {
+          "from": "08:00",
+          "to": "22:00"
+        }
+      ],
+      "thursday": [
+        {
+          "from": "08:00",
+          "to": "22:00"
+        }
+      ],
+      "friday": [
+        {
+          "from": "08:00",
+          "to": "22:00"
+        }
+      ],
+      "saturday": [
+        {
+          "from": "08:00",
+          "to": "22:00"
+        }
+      ],
+      "sunday": [
+        {
+          "from": "09:00",
+          "to": "21:00"
+        }
+      ]
+    },
+    "offerRegion": 4,
+    "offerRegionName": "4 - Almere",
+    "services": [
+      "shopNGo",
+      "lidlPlus",
+      "bake"
+    ],
+    "modifiedAt": "2026-12-06T03:12:51Z"
+  },
+  {
+    "id": "NL00624",
+    "name": "Amsterdam",
+    "type": "STORE",
+    "street": "Eerste van Swindenstraat",
+    "houseNumber": "52A",
+    "postalCode": "1093 GG",
+    "city": "Amsterdam",
+    "state": "Noord-Holland",
+    "latitude": 52.36237,
+    "longitude": 4.92675,
+    "distanceKm": 1.6,
+    "status": "open",
+    "timeZone": "Europe/Amsterdam",
+    "openingDays": [
+      {
+        "date": "2026-12-08",
+        "reason": "REGULAR",
+        "ranges": [
+          {
+            "from": "2026-12-08T08:00:00",
+            "to": "2026-12-08T21:00:00"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-09",
+        "reason": "REGULAR",
+        "ranges": [
+          {
+            "from": "2026-12-09T08:00:00",
+            "to": "2026-12-09T21:00:00"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-10",
+        "reason": "REGULAR",
+        "ranges": [
+          {
+            "from": "2026-12-10T08:00:00",
+            "to": "2026-12-10T21:00:00"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-11",
+        "reason": "REGULAR",
+        "ranges": [
+          {
+            "from": "2026-12-11T08:00:00",
+            "to": "2026-12-11T21:00:00"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-12",
+        "reason": "REGULAR",
+        "ranges": [
+          {
+            "from": "2026-12-12T08:00:00",
+            "to": "2026-12-12T21:00:00"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-13",
+        "reason": "SUNDAY_REPEAT",
+        "ranges": [
+          {
+            "from": "2026-12-13T10:00:00",
+            "to": "2026-12-13T20:00:00"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-14",
+        "reason": "REGULAR",
+        "ranges": [
+          {
+            "from": "2026-12-14T08:00:00",
+            "to": "2026-12-14T21:00:00"
+          }
+        ]
+      }
+    ],
+    "regularHours": {
+      "monday": [
+        {
+          "from": "08:00",
+          "to": "21:00"
+        }
+      ],
+      "tuesday": [
+        {
+          "from": "08:00",
+          "to": "21:00"
+        }
+      ],
+      "wednesday": [
+        {
+          "from": "08:00",
+          "to": "21:00"
+        }
+      ],
+      "thursday": [
+        {
+          "from": "08:00",
+          "to": "21:00"
+        }
+      ],
+      "friday": [
+        {
+          "from": "08:00",
+          "to": "21:00"
+        }
+      ],
+      "saturday": [
+        {
+          "from": "08:00",
+          "to": "21:00"
+        }
+      ],
+      "sunday": [
+        {
+          "from": "10:00",
+          "to": "20:00"
+        }
+      ]
+    },
+    "offerRegion": 4,
+    "offerRegionName": "4 - Almere",
+    "services": [
+      "shopNGo",
+      "lidlPlus",
+      "bake"
+    ],
+    "modifiedAt": "2026-12-06T03:12:54Z"
+  },
+  {
+    "id": "NL00423",
+    "name": "Amsterdam",
+    "type": "STORE",
+    "street": "Alberdingk Thijmstraat",
+    "houseNumber": "21",
+    "postalCode": "1054 AH",
+    "city": "Amsterdam",
+    "state": "Noord-Holland",
+    "latitude": 52.36411,
+    "longitude": 4.87669,
+    "distanceKm": 1.9,
+    "status": "open",
+    "timeZone": "Europe/Amsterdam",
+    "openingDays": [
+      {
+        "date": "2026-12-08",
+        "reason": "REGULAR",
+        "ranges": [
+          {
+            "from": "2026-12-08T08:00:00",
+            "to": "2026-12-08T21:00:00"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-09",
+        "reason": "REGULAR",
+        "ranges": [
+          {
+            "from": "2026-12-09T08:00:00",
+            "to": "2026-12-09T21:00:00"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-10",
+        "reason": "REGULAR",
+        "ranges": [
+          {
+            "from": "2026-12-10T08:00:00",
+            "to": "2026-12-10T21:00:00"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-11",
+        "reason": "REGULAR",
+        "ranges": [
+          {
+            "from": "2026-12-11T08:00:00",
+            "to": "2026-12-11T21:00:00"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-12",
+        "reason": "REGULAR",
+        "ranges": [
+          {
+            "from": "2026-12-12T08:00:00",
+            "to": "2026-12-12T21:00:00"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-13",
+        "reason": "SUNDAY_REPEAT",
+        "ranges": [
+          {
+            "from": "2026-12-13T09:00:00",
+            "to": "2026-12-13T21:00:00"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-14",
+        "reason": "REGULAR",
+        "ranges": [
+          {
+            "from": "2026-12-14T08:00:00",
+            "to": "2026-12-14T21:00:00"
+          }
+        ]
+      }
+    ],
+    "regularHours": {
+      "monday": [
+        {
+          "from": "08:00",
+          "to": "21:00"
+        }
+      ],
+      "tuesday": [
+        {
+          "from": "08:00",
+          "to": "21:00"
+        }
+      ],
+      "wednesday": [
+        {
+          "from": "08:00",
+          "to": "21:00"
+        }
+      ],
+      "thursday": [
+        {
+          "from": "08:00",
+          "to": "21:00"
+        }
+      ],
+      "friday": [
+        {
+          "from": "08:00",
+          "to": "21:00"
+        }
+      ],
+      "saturday": [
+        {
+          "from": "08:00",
+          "to": "21:00"
+        }
+      ],
+      "sunday": [
+        {
+          "from": "09:00",
+          "to": "21:00"
+        }
+      ]
+    },
+    "offerRegion": 4,
+    "offerRegionName": "4 - Almere",
+    "services": [
+      "lidlPlus",
+      "bake"
+    ],
+    "modifiedAt": "2026-12-06T03:12:52Z"
+  }
+]

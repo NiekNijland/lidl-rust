@@ -1,0 +1,7 @@
+{
+    "errorResponse": {
+        "code": "401",
+        "message": "Unauthorized",
+        "info": "FailedToResolveAPIKey"
+    }
+}
